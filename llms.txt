@@ -1,0 +1,22 @@
+# ARENA for Agents
+
+> ARENA este un curs intensiv de vânzări pentru agenți imobiliari, construit în jurul unui simulator AI de conversații reale (role play) cu voce, feedback live de la un coach și verdict măsurabil după fiecare exercițiu. Nivelul 1 simulează apeluri telefonice cu 15 tipuri de proprietari; Nivelul 2 simulează vizionări la proprietate cu 3 tipuri de proprietari pe 6 etape. Acces pe viață, 40 de apeluri/vizite incluse per nivel, diplomă PDF, garanție de returnare a banilor în 14 zile. Disponibil în română (România) și engleză (Dubai/UAE și restul Emiratelor).
+
+## Produs
+- [Ce este ARENA](https://www.arenaforagents.com/ce-este.html): descrierea produsului și a modului de învățare prin exercițiu, nu prin teorie.
+- [Niveluri](https://www.arenaforagents.com/niveluri.html): Nivelul 1 (apel telefonic) și Nivelul 2 (vizionare proprietate), structură și obiective.
+- [Cum funcționează](https://www.arenaforagents.com/cum-functioneaza.html): mecanica simulatorului, coach-ul și evaluatorul.
+- [Pentru cine](https://www.arenaforagents.com/pentru-cine.html) și [Pentru agenții](https://www.arenaforagents.com/pentru-agentii.html): public țintă (agenți individuali și agenții/echipe).
+- [Prețuri](https://www.arenaforagents.com/preturi.html): Nivel 1 — 475 lei, Nivel 2 — 740 lei, acces pe viață, garanție 14 zile.
+- [Cere un demo](https://www.arenaforagents.com/cere-demo.html) / [Contact](https://www.arenaforagents.com/contact.html).
+
+## Blog (ghiduri și întrebări frecvente pentru agenți imobiliari)
+- [Blog ARENA](https://www.arenaforagents.com/blog.html): articole despre vânzări, obiecții, exclusivitate și pregătirea agenților.
+
+## Ediția internațională
+- [ARENA for Agents (English, Dubai & Gulf)](https://www.arenaforagents.com/en/index.html): aceeași platformă, adaptată pentru piața din Dubai/UAE și restul Emiratelor, cu prețuri în AED.
+
+## Companie
+- Marcă: ARENA for Agents (brand independent, fără asociere publică cu alte firme ale autoarei)
+- Contact: contact@arenaforagents.com
+- Notă: ARENA nu afișează niciun număr de telefon pe site — contactul se face exclusiv prin email sau formularul de pe site.
